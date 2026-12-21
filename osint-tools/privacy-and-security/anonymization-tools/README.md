@@ -29,6 +29,13 @@ This section covers tools and practices for reducing an investigator's identifia
 
 Open the CSV in any spreadsheet application and fill in the status columns as you submit and confirm each opt-out request. Most services require periodic re-submission, as data is often re-aggregated from public records over time.
 
+### Local tracking options
+
+| Option | Description | Best For | Cost |
+|---|---|---|---|
+| Included `data_broker_optout_tracker.csv` | Spreadsheet template for recording requests to the brokers covered by this guide | Investigators managing a short manual checklist | Free |
+| [f*ck data brokers](https://databrokers.dev/) | Open-source local tool for generating and tracking deletion and opt-out requests | Structured request generation and status tracking across its supported jurisdictions | Free (MIT-licensed) |
+
 ---
 
 ## Usage Notes
@@ -46,4 +53,4 @@ Open the CSV in any spreadsheet application and fill in the status columns as yo
 ---
 
 **Version:** 1.0
-**Last Updated:** 2026-07-25
+**Last Updated:** 2026-12-21
